@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050b1a">
+<title>Project Noel • HB Designs</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<div id="world"><picture><source media="(max-aspect-ratio:1/1)" srcset="portrait.png"><img src="landscape.png" alt="" id="land"></picture><div id="mist"></div></div>
+<canvas id="air"></canvas><canvas id="pine"></canvas><canvas id="fx"></canvas>
+<header><div class="brand"><svg id="flake" viewBox="-24 -24 48 48" aria-hidden="true"></svg>Project Noel</div>
+<div class="row"><button id="audio" aria-label="Toggle sound"></button><button id="full" title="Fullscreen" aria-label="Fullscreen" data-icon="full"></button></div></header>
+<main>
+<section id="gate" hidden>
+<div class="line">Countdown to</div><h1>Christmas</h1>
+<div id="timer" role="timer"><div><b>00</b>Days</div><i></i><div><b>00</b>Hours</div><i></i><div><b>00</b>Minutes</div><i></i><div><b>00</b>Seconds</div></div>
+<div id="unlock"><div class="line" data-icon="gift"></div><p>Your surprise unlocks on December 25</p></div>
+<button class="gold" hidden id="welcome">Welcome</button>
+</section>
+<section id="intro" hidden><div class="line" id="over">The magic of</div><h1 id="title">Christmas</h1><p id="subtitle">Somewhere beneath the stars, a special surprise awaits you.</p><button class="gold" id="enter">Enter the Magic</button></section>
+<section id="box" hidden>
+<button aria-label="Unwrap gift" id="gift"><span id="cube"><span class="solid"></span><span id="lid" class="solid"></span><span id="bow"><i></i><i></i></span><span id="tag"></span></span></button>
+<div id="hint"><p id="instruction" aria-live="polite">Tap the gift three times to reveal your surprise.</p><div id="dots"><i></i><i></i><i></i></div></div>
+</section>
+<section id="play" hidden>
+<div id="presents"></div><button id="star" title="Make the star shine" aria-label="Make the star shine"></button>
+<div id="zoom"><button aria-label="Zoom in">+</button><button aria-label="Reset view" data-icon="reset"></button><button aria-label="Zoom out">−</button></div>
+<nav></nav><button id="menu" data-icon="menu" aria-label="Tree tools"></button>
+<button class="gold" id="create">Create your own</button>
+</section>
+</main>
+
+<footer>
+    <p class="credit">Crafted with <span>♥</span> by <strong>HB Designs</strong></p>
+    <div class="contact-box" role="region" aria-label="Get in touch">
+        <div class="contact-title">Get in touch</div>
+        <div class="contact-grid">
+            <div class="contact-item">
+                <span class="contact-label">Contact</span>
+                <a href="https://wa.me/237654177854" target="_blank" rel="noopener noreferrer">654177854</a>
+            </div>
+            <div class="contact-divider" aria-hidden="true"></div>
+            <div class="contact-item">
+                <span class="contact-label">Gmail</span>
+                <a href="mailto:henepapah23@gmail.com">hb@gmail.com</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<div id="toast" role="status" hidden></div>
+<dialog><button id="close" aria-label="Close">×</button><div id="content"></div></dialog>
+<div id="loading"><div>❄︎</div><p>Gathering Christmas magic…</p><progress max="100" value="0"></progress><small>0%</small></div>
+</body></html>
+
